@@ -45,7 +45,7 @@ public class HomeModule : NancyModule
 
 ## Bootstrapper DiagnosticsConfiguration
 
-In Nancy v2 there is a whole new configuration API. This is now handled in the bootstrapper by overriding the Configure method.  For Diagnostics you can use it like so:
+In Nancy `v2` there is a whole new configuration API. This is now handled in the bootstrapper by overriding the `Configure` method.  For `Diagnostic` you can use it like so:
 
 ```c#
 public override void Configure(Nancy.Configuration.INancyEnvironment environment)
