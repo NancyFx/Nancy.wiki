@@ -78,10 +78,10 @@
 
 * [[Nancy and VB.Net: testing your modules.|http://blogs.lessthandot.com/index.php/WebDev/ServerProgramming/nancy-and-vb-net-testing]]
 * [[Testing Modules in Nancy|http://blog.robertblixt.com/post/testing-modules-in-nancy]]
+* [[Testing (razor) views|http://www.marcusoft.net/2013/02/NancyViewTesting.html]]
 * [[1.  Intro to testing with Nancy|http://www.marcusoft.net/2013/01/NancyTesting1.html]]
 * [[2.  The Configurable bootstrapper|http://www.marcusoft.net/2013/01/NancyTesting2.html]]
 * [[3.  The Browser and Response objects|http://www.marcusoft.net/2013/01/NancyTesting3.html]]
-* [[Testing (razor) views|http://www.marcusoft.net/2013/02/NancyViewTesting.html]]
 * [[4.  Hat and shoeless testing with Simple.Data|http://www.marcusoft.net/2013/02/NancyTesting4.html]]
 * [[5.  Executable Specifications Through The Full Stack, In Memory|http://www.marcusoft.net/2013/02/NancyTesting5.html]]
 
