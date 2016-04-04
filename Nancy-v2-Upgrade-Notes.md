@@ -76,4 +76,11 @@ This `namespace`has been renamed to `Nancy.Serialization.ServiceStack`
 ## DefaultResponseFormatter  constructor change
 One of the arguments was previously an array of `ISerializer`, this is now a `ISerializerFactory`
 
- 
+## Nancy.ViewEngines.Razor dependencies
+As of `2.x` the `Nancy.ViewEngines.Razor` engine now uses Roslyn internally to compile views. Unfortunately the Nuget for `Nancy.ViewEngines.Razor 2.0-alpha` is missing a couple of dependencies which are needed to compile and render views. For the time being you will need to explicitly install these packages yourself (in the presented order)
+
+- `Install-Package Microsoft.Net.Compiler -Versions 1.1.1`
+- `Install-Package Microsoft.CodeDom.Providers.DotNetCompilerPlatform -Version 1.0.1`
+- `Install-Package Microsoft.CodeAnalysis.CSharp -Version 1.1.1`
+
+> If you get any runtime exceptions, please check your `*.config` file for any invalid assembly binding redirects
