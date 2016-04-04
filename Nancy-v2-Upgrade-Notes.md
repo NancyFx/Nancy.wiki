@@ -14,17 +14,6 @@ Get["/"] = async (parameters, ct) => {
 
 > :warning:  To ease the transition, `2.0-alpha` contains a class called `LegacyNancyModule` which exposes the same route declaration syntax as before. Inherit from this to help ease the transition to async routes. However, please note that this is makes as _obsolete_ and will be removed in a later update (undecided which)
 
-## Non-async helpers in 2.0-alpha
-
-While the routes in `2.x` are async, not all of the helpers have been migrated for the `2.0-alpha`.
-
-These are
-- `View[".."]`
-- `Negotiate`
-- `Response.AsXXXX`
-
-In the meantime, you can wrap them in `await Task.FromResult(...)`
-
 ## StaticConfiguration migrated to configuration api
 
 Most of the members in `StaticConfiguration` have been moved out and migrated over to the new [Configuration API](Configuration-API-(Draft)).
