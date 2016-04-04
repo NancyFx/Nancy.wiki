@@ -2,7 +2,7 @@
 
 ## NancyModule is now all async
 
-In Nancy `1.x` you had the option to turn a route into async by setting the `runAsync` property to `true`. In `2.x` all routes are no async, and as such the method signature has changed
+In Nancy `1.x` you had the option to turn a route into async by setting the `runAsync` property to `true`. In `2.x` all routes are now async, and as such the method signature has changed
 
 ```
 Get["/"] = async (parameters, ct) => {
