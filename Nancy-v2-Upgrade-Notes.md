@@ -1,5 +1,42 @@
 # Overview
 
+## NancyModule is now all async
+
+In Nancy `1.x` you had the option to turn a route into async by setting the `runAsync` property to `true`. In `2.x` all routes are no async, and as such the method signature has changed
+
+```
+Get["/"] = async (parameters, ct) => {
+   return await <your async operation>
+}
+```
+
+`parameters` is, as before`, an `DynamicDictionary` instance that contains all route parameters. The new `ct` parameter is a `CancellationToken`.
+
+> :warning:  To ease the transition, `2.0-alpha` contains a class called `LegacyNancyModule` which exposes the same route declaration syntax as before. Inherit from this to help ease the transition to async routes. However, please note that this is makes as _obsolete_ and will be removed in a later update (undecided which)
+
+## Non-async helpers in 2.0-alpha
+
+While the routes in `2.x` are async, not all of the helpers have been migrated for the `2.0-alpha`.
+
+These are
+- `View[".."]`
+- `Negotiate`
+- `Response.AsXXXX`
+
+In the meantime, you can wrap them in `await Task.FromResult(...)`
+
+## StaticConfiguration migrated to configuration api
+
+Most of the members in `StaticConfiguration` have been moved out and migrated over to the new [Configuration API](Configuration-API-(Draft)).
+
+The following settings have been migrated
+
+- Json
+- Xml
+- View
+- Tracing
+- Routing
+
 ## Context.CurrentUser ClaimsPrincipal Mapping to Domain Object
 
 In Nancy `1.x` versions `Context.CurrentUser` was a `IUserIdentity`, you could add properties to your implementation and then access these properties that were not on the interface by casting eg. `var customerId = ((MyUser)Context.CurrentUser).CustomerId;`
