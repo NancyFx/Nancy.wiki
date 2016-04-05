@@ -34,7 +34,7 @@ public class DatePartsConverter : JavaScriptConverter
 
       json.TryGetValue("year", out year);
       json.TryGetValue("month", out month);
-      json.TryGetvalue("day", out day);
+      json.TryGetValue("day", out day);
 
       if ((year is int)
        && (month is int)
