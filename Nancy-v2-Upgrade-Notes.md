@@ -73,7 +73,7 @@ One of the arguments was previously an array of `ISerializer`, this is now an `I
 
 As of 2.x, the `Nancy.ViewEngines.Razor` engine uses Roslyn internally to compile views. Unfortunately the Nuget for `Nancy.ViewEngines.Razor` (2.0-alpha) is missing a couple of dependencies which are needed to compile and render views. For the time being you will need to explicitly install these packages yourself (in the presented order):
 
-- `Install-Package Microsoft.Net.Compilers -Versions 1.1.1`
+- `Install-Package Microsoft.Net.Compilers -Version 1.1.1`
 - `Install-Package Microsoft.CodeDom.Providers.DotNetCompilerPlatform -Version 1.0.1`
 - `Install-Package Microsoft.CodeAnalysis.CSharp -Version 1.1.1`
 
