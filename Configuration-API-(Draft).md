@@ -279,7 +279,7 @@ At the core level, Nancy is really only aware of two configuration interfaces; `
 
 ### Controlling the configuration of an environment
 
-The `INancyEnvironmentConfigurator` interface defines the functionality of a class that is responsible for handing of a configured `INancyEnvironment` instance to Nancy during `NancyBootstrapperBase.Initialise`.
+The `INancyEnvironmentConfigurator` interface defines the functionality of a class that is responsible for handing off a configured `INancyEnvironment` instance to Nancy during `NancyBootstrapperBase.Initialise`.
 
 ```c#
 /// <summary>
@@ -300,7 +300,7 @@ public interface INancyEnvironmentConfigurator : IHideObjectMembers
 
 The `DefaultNancyEnvironmentConfigurator` implementation introduces two new concepts, to the configuration system; the `INancyDefaultConfigurationProvider` (which was described in the section [Providing default configurations](#providing-default-configurations)) and the `INancyEnvironmentFactory` (described in the [Controlling the creation of an environment](#controlling-the-creation-of-an-environment) section further down).
 
-So Nancy does not really know about the concept of classes that can provide default configurations if non where provided by the user, that behavior is all introduced by `DefaultNancyEnvironmentConfigurator`.
+So Nancy does not really know about the concept of classes that can provide default configurations if none were provided by the user, that behavior is all introduced by `DefaultNancyEnvironmentConfigurator`.
 
 If you need to customize the functionality around how an environment is configured, you should create your own `INancyEnvironmentConfigurator` implementation and register it with the bootstrapper, in your application.
 
