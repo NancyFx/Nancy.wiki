@@ -7,7 +7,7 @@
 [[Statement on strong naming]]
 
 ## Community
-[[(Jabbr) For realtime question / answers|https://jabbr.net/#/rooms/nancyfx]]
+[[(Slack) For realtime question / answers|http://slack.nancyfx.org/]]
 
 [[Nancy tag|http://stackoverflow.com/questions/tagged/nancy]] on Stack Overflow for question / answers
 
