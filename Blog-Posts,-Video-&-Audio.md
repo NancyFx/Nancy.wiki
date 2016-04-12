@@ -112,3 +112,4 @@
 ### Books featuring Nancy
 * [[Instant Nancy Web Development|https://www.packtpub.com/web-development/instant-nancy-web-development-instant]]
 * [[Microservices in .NET with C#, the Nancy framework, and OWIN middleware|https://manning.com/books/microservices-in-net]]
+* [[NancyFX Succinctly - Free but you have to register | https://www.syncfusion.com/resources/techportal/details/ebooks/nancyfx]]
