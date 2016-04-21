@@ -32,6 +32,45 @@ In the Nancy 1.x versions, `Context.CurrentUser` was an `IUserIdentity`, you cou
 
 In v2.x of Nancy, `Context.CurrentUser` is a `ClaimsPrincipal`. By default this contains an list of claims that the user has. So to get a name value for example you would have do something like `Context.CurrentUser.FindFirst(ClaimTypes.Name).Value`.
 
+As an example you could implement properties like in v1 like so:
+
+```csharp
+public class MyPrincipal : ClaimsPrincipal
+{
+   public MyPrincipal(IPrincipal principal) : base(principal)
+   {
+   }
+
+   public string FullName => FindFirst(ClaimTypes.Name).Value;
+}
+
+public static class PrincipalExtensions
+{
+   public static MyPrincipal AsMyPrincipal(this IPrincipal principal)
+   {
+       if (principal != null)
+       {
+           return principal as MyPrincipal
+               ?? new MyPrincipal(principal);
+       }
+
+       return null;
+   }
+}
+
+public class HomeModule : NancyModule
+{
+    public HomeModule()
+    {
+        Get["/] = (parameters, token) =>
+        {
+            var user = Context.CurrentUser.AsMyPrincipal();
+            return Task.FromResult<dynamic>(user.FullName);
+        };
+    }
+}
+```
+
 ## Bootstrapper DiagnosticsConfiguration
 
 In Nancy v2.x there is a whole new configuration API. This is now handled in the bootstrapper by overriding the `Configure` method.  For diagnostics, you can use it like this:
