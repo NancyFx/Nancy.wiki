@@ -107,7 +107,7 @@ You can remove the urlacl using the following command.
 
 Also but the port may need to be opened on the machine or corporate firewall to allow access to the service.
 
-# Accessing OWIN environment variables
+## Accessing OWIN environment variables
 
 ```c#
 public class HomeModule : NancyModule
@@ -144,7 +144,7 @@ public class HomeModule : NancyModule
 }
 ```
 
-# Conditional pass-through
+## Conditional pass-through
 
 Nancy in an OWIN pipeline is, by default, terminating. That is, when it fails to resolve a handler or static content, it will complete the request and return a 404. Subsequent middleware will not be invoked. For example, given this Startup...
 ```c#
@@ -202,3 +202,32 @@ public class Startup
 }
 ```
 
+## Extra steps required when using `Microsoft.Owin.Host.SystemWeb`
+
+When you are hosting Nancy using `Microsoft.Owin.Host.SystemWeb` you need some additional configuration to get it working in IIS.
+
+First of all, in your OWIN `Startup.cs` you will need to add `app.UseStageMarker(PipelineStage.MapHandler)`, for example:
+
+```c#
+using Microsoft.Owin.Extensions;
+using Owin;
+
+public class Startup
+{
+    public void Configuration(IAppBuilder app)
+    {
+        app.UseNancy();
+        app.UseStageMarker(PipelineStage.MapHandler);
+    }
+}
+```
+
+You will also have to add the following to your Web.config:
+
+```
+<system.webServer>
+    <modules runAllManagedModulesForAllRequests="true" />
+</system.webServer>
+```
+
+Without this additional configuration, the `StaticFileModule` from OWIN would intercept the request and return a 404.
