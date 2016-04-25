@@ -1,6 +1,6 @@
 This document provides an overview on how to enable basic authentication in your Nancy application. For a full working sample, please refer to the `Nancy.Demo.Authentication.Basic` project in the Nancy solution.
 
-To enable forms authentication in your application, you need to complete the following steps
+To enable basic authentication in your application, you need to complete the following steps
 
 1. Install the `Nancy.Authentication.Basic` package
 1. Implement an `IUserMapper`
