@@ -36,7 +36,7 @@ A single method whose sole responsibility is to take the GUID identifier and ret
 
 ## Modifying your application to handle basic authentication
 
-Once you have the required package installed, it is time to enable basic authentication, but hooking it up to the [application pipeline](The Application Before, After and OnError pipelines) in your [bootstrapper](Bootstrapper).
+Once you have the required package installed, it is time to enable basic authentication, by hooking it up to the [application pipeline](The Application Before, After and OnError pipelines) in your [bootstrapper](Bootstrapper).
 
 This is done by calling the `EnableBasicAuthentication` extension method (which is installed with the `Nancy.Authentication.Basic` package), on the `IPipelines`.
 
