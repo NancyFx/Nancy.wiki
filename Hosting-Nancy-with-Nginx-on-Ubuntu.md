@@ -4,7 +4,7 @@ Although you could run NancyFx just self hosted on a Linux machine, using Nginx 
 
 * Reverse proxy 
 * load balancing
-* bypassing nancy for any static content 
+* bypassing nancy for any static content so that you don't have to setup nancy routes for them
 
 
 # Install mono on your ubuntu machine
