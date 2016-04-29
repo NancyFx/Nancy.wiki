@@ -6,8 +6,7 @@ Although you could run NancyFx just self hosted on a Linux machine, using Nginx 
 * load balancing
 * bypassing nancy for any static content so that you don't have to setup nancy routes for them
 
-
-# Install mono on your ubuntu machine
+# Install mono on your Ubuntu machine
 
 > Note: Due to how Ubuntu updates its packages, the version of Mono that comes bundled on Ubuntu will almost always be outdated, and as of April 2015 is not suitable for our purposes.
 
