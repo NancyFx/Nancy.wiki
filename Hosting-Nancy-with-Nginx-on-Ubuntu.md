@@ -1,4 +1,11 @@
-This tutorial describes how to install and run a NancyFx powered website on [Ubuntu 14.04][ubuntu], but newer versions will probably work fine.
+This tutorial describes how to install and run a NancyFx behind Nginx web server powered website on [Ubuntu 14.04][ubuntu], but newer versions will probably work fine.
+
+Although you could run NancyFx just self hosted on a Linux machine, using Nginx has a lot of advantages like:
+
+* Reverse proxy 
+* load balancing
+* bypassing nancy for any static content 
+
 
 # Install mono on your ubuntu machine
 
@@ -99,6 +106,8 @@ namespace NancyDemo
 
 Make sure it works locally first! Go ahead and start the debugger. You should be able to go to `http://localhost:8888` in your web browser and see the "Hello World!" message.
 
+To install your nancy appliction on Linux, grab anything from your Bin/Release or Debug folder and copy it to any place you want on your Linux machine, but make sure that your Content folder ends up on  /var/www/nancydemo/Content/ for making the nginx config below to work. For the following we asume that you copied all of it to /var/www/nancydemo/ 
+
 # Install nginx
 [nginx][nginx] is the webserver we're using. We configure it to forward all requests to the nancy self hosted application. The content folder with static files will be handled by nginx.
 
@@ -123,6 +132,8 @@ Create the website configuration file in /etc/nginx/sites-available/nancydemo wi
         }
     }
 
+This lets your server forward any requests send to port 80 to your running nancy instance listening on port 8888 with the exception of static content that is requested from /Content/
+
 When testing, instead of `yourdomainname.com`, you can substitute the local IP address, eg `192.168.1.200`.
 
 To enable the website, create a symbolic link from the sites-available to the sites-enabled folder. This will make it easy to temporary disable sites in the future.
@@ -141,7 +152,7 @@ To make sure our nancy self hosted website never stops, we use [supervisor][supe
 Configure supervisor by creating a new file /etc/supervisor/conf.d/nancydemo.conf
 
     [program:nancydemo]
-    command=mono NancyDemo.exe -d
+    command=mono /var/www/nancydemo/NancyDemo.exe -d
     user=www-data
     stderr_logfile = /var/log/supervisor/nancydemo-err.log
     stdout_logfile = /var/log/supervisor/nancydemo-stdout.log
