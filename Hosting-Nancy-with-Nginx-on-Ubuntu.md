@@ -2,7 +2,7 @@ This tutorial describes how to install and run a NancyFx behind Nginx web server
 
 Although you could run NancyFx just self hosted on a Linux machine, using Nginx has a lot of advantages like:
 
-* Reverse proxy 
+* reverse proxy 
 * load balancing
 * bypassing nancy for any static content so that you don't have to setup nancy routes for them
 
