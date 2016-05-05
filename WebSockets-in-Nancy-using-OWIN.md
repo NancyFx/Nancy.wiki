@@ -115,7 +115,7 @@ namespace WebApplication6
 
             Get["/websocket"] = x => {
 
-                var env = (IDictionary<string, object>)Context.Items[NancyOwinHost.RequestEnvironmentKey];
+                var env = (IDictionary<string, object>)Context.Items[NancyMiddleware.RequestEnvironmentKey];
 
                 object temp;
                 if (env.TryGetValue("websocket.Accept", out temp) && temp != null) // check if the owin host supports web sockets
