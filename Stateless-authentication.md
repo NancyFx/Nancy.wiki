@@ -64,7 +64,7 @@ var configuration =
 
         try
         {
-            var payload = Jose.JWT.Decode<JwtToken>(jwtToken, QmdRepository.SecretKey);
+            var payload = Jose.JWT.Decode<JwtToken>(jwtToken, SecretKey);
 
             var tokenExpires = DateTime.FromBinary(payload.exp);
 
