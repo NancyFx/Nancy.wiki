@@ -54,5 +54,50 @@ var configuration =
     });
 ```
 
+Sample for securing a single module with JWT using [jose-jwt](https://github.com/dvsekhvalnov/jose-jwt) library :
+
+```
+            var configuration =
+                new StatelessAuthenticationConfiguration(ctx =>
+                {
+                    var jwtToken = ctx.Request.Headers.Authorization;
+
+                    try
+                    {
+                        var payload = Jose.JWT.Decode<JwtToken>(jwtToken, QmdRepository.SecretKey);
+
+                        var tokenExpires = DateTime.FromBinary(payload.exp);
+
+                        if (tokenExpires > DateTime.UtcNow)
+                        {
+                            return new ClaimsPrincipal(new HttpListenerBasicIdentity(payload.sub, null));
+                        }
+
+                        return null;
+
+
+                    }
+                    catch (Exception)
+                    {
+                        return null;
+                    }
+                });
+
+            StatelessAuthentication.Enable(this,configuration);
+```
+
+Where `JwtToken` is a simple data class:
+
+```
+    public class JwtToken
+    {
+        public string  sub;
+        public long exp;
+    }
+```
+
+
+
+
 
 [<< Part 22. Authentication](Authentication overview) - [Documentation overview](Documentation) - [Part 22. Forms >>](Forms Authentication)
