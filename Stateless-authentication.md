@@ -25,8 +25,10 @@ StatelessAuthentication.Enable(pipelines, statelessAuthConfiguration);
 
 ### Per module
 ```c#
-StatelessAuthentication.Enable(module, statelessAuthConfiguration);
+StatelessAuthentication.Enable(this, statelessAuthConfiguration);
 ```
+
+If you want to enable it per module, it has to be done in the module constructor.
 
 The `statelessAuthConfiguration` variable, that is passed into `StatelessAuthentication.Enable` method, is an instance of the `StatelessAuthenticationConfiguration` type, which enables you to customize the behavior of the stateless authentication provider.
 
