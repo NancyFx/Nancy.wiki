@@ -3,7 +3,7 @@ By default, Nancy will use an icon of the Nancy logo as the favicon for any Nanc
 ## Replacing the default FavIcon
 Simply place a `.ico` or `.png` file, called _favicon_ anywhere in your application path (to learn more about the application root path, please consult the [[The Root Path]] section) and Nancy will recursively scan your application, at start up, for the file.
 
-If you have more then one favicon in your application, the first one it finds will be used.
+If you have more than one favicon in your application, the first one it finds will be used.
 
 ### Using an embedded icon
 You can also embed a favicon in your application assembly. To make Nancy use the embedded icon, simply override the `FavIcon` property of your bootstrapper, and add the following code:
