@@ -73,7 +73,7 @@ private object AddUser(dynamic parameters)
 
     if (!validationResult.IsValid)
     {
-        return Negotiate.WithModel(validation).WithStatusCode(HttpStatusCode.BadRequest);
+        return Negotiate.WithModel(validationResult).WithStatusCode(HttpStatusCode.BadRequest);
     }
 
     _userService.AddUser(userInfo.Username, userInfo.Password);
