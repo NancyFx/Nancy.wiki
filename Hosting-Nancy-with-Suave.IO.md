@@ -12,7 +12,6 @@ Run `paket install` and then; add an implementation to your console app:
 ``` fsharp
 namespace Suave.NancyFx
 
-open Suave.Types
 open Suave.Web
 open Suave.Owin
 open Nancy
@@ -35,7 +34,7 @@ module Program =
   [<EntryPoint>]
   let main argv =
     let opts = new NancyOptions()
-    let app = OwinApp.ofMidFunc (NancyMiddleware.UseNancy(opts))
+    let app = OwinApp.ofMidFunc "/" (NancyMiddleware.UseNancy(opts))
     startWebServer defaultConfig app
     0
 ```
