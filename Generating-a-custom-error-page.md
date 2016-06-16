@@ -2,7 +2,8 @@ A blog post explaining this in C# is available [here](http://mike-ward.net/2013/
 
 Additional (more recent) C# post is available [here](https://blog.tommyparnell.com/custom-error-pages-in-nancy/).
 
-A blog post in VB.Net is available [here](http://blogs.lessthandot.com/index.php/WebDev/ServerProgramming/nancy-and-custom-error-pages)
+A blog post in VB.Net is available [here](http://blogs.lessthandot.com/index.php/WebDev/ServerProgramming/nancy-and-custom-error-pages)(404)
+
 
 **A note on the IStatusCodeHandler in release mode**
 
