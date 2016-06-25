@@ -1,4 +1,4 @@
-First of all, welcome to Nancy! Our main inspiration is the Sinatra framework for Ruby and, hence, Nancy was named after the daughter of Frank Sinatra :) Many people wonder what **Fx** in NancyFx means so here it is (drum roll); it just means *framework*! NancyFx is the umbrella project that contains all the components.
+First of all, welcome to Nancy! Our main inspiration is the Sinatra framework for Ruby and, hence, Nancy was named after the daughter of Frank Sinatra :) Many people wonder what **Fx** in NancyFx means so here it is (drum roll); it just means *framework*! NancyFx is the name of the umbrella project that contains all the components.
 
 These guides will give you a quick tour of some of the features in Nancy without diving into too many details. There will be more to things than meets the eye so we invite you to explore Nancy on your own as well!
 
