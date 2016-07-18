@@ -1,6 +1,8 @@
 # Overview
 
-## Routing syntas has changed to `Get("/", args => "Hello World");`, these can be made `async` by adding the `async/await` keywords. For more info see the PR where it all changed https://github.com/NancyFx/Nancy/pull/2441
+## Routing 
+
+Routing syntax has changed to `Get("/", args => "Hello World");`, these can be made `async` by adding the `async/await` keywords. For more info see the PR where it all changed https://github.com/NancyFx/Nancy/pull/2441
 
 ## StaticConfiguration migrated to configuration API
 
