@@ -1,18 +1,6 @@
 # Overview
 
-## NancyModule is now all async
-
-In Nancy 1.x you had the option to turn a route into async by setting the `runAsync` property to `true`. In 2.x all routes are now async, and as such the method signature has changed:
-
-```csharp
-Get["/"] = (parameters, ct) => {
-   return <your async operation>
-}
-```
-
-`parameters` is, as before, a `DynamicDictionary` instance that contains all route parameters. The new `ct` parameter is a `CancellationToken`.
-
-> :information_source: To ease the transition, 2.0-alpha contains a class called `LegacyNancyModule` which exposes the same route declaration syntax as before. Inherit from this to help ease the transition to async routes. However, please note that this is marked as _obsolete_ and will be removed in a later update (undecided which).
+## Routing syntas has changed to `Get("/", args => "Hello World");`, these can be made `async` by adding the `async/await` keywords. For more info see the PR where it all changed https://github.com/NancyFx/Nancy/pull/2441
 
 ## StaticConfiguration migrated to configuration API
 
