@@ -27,11 +27,6 @@ public class ResourceModule : NancyModule
         Get("/list", parameters => {
             return "The list of products";
         });
-
-        // would capture routes to /products/list sent as a asynchronous GET request
-        Get("/list-async", async parameters => {
-            return "The list of products";
-        });
     }
 }
 ```
