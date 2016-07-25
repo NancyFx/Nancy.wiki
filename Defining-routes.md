@@ -8,10 +8,10 @@ public class ProductsModule : NancyModule
 {
     public ProductsModule()
     {
-        Get["/products/{id}"] = _ =>
+        Get("/products/{id}", _ =>
         {
             //do something
-        };
+        });
     }
 }
 ```
@@ -23,7 +23,7 @@ public class ProductsModule : NancyModule
 {
     public ProductsModule()
     {
-        Get["/products/{id}", runAsync: true] = async (_, token) =>
+        Get("/products/{id}", async (_, token) =>
         {
             //do something long and tedious
         };
