@@ -23,10 +23,15 @@ public class ResourceModule : NancyModule
 {
     public ResourceModule() : base("/products")
     {
-        // would capture routes to /products/list sent as a GET request
-        Get["/list"] = parameters => {
+        // would capture routes to /products/list sent as a synchronous GET request
+        Get("/list", parameters => {
             return "The list of products";
-        };
+        });
+
+        // would capture routes to /products/list sent as a asynchronous GET request
+        Get("/list-async", async parameters => {
+            return "The list of products";
+        });
     }
 }
 ```
