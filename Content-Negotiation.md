@@ -112,9 +112,9 @@ Once it has all the `ProcessorMatch` return values it orders them, in decending 
 
 Nancy ships with a couple of default response processors that are automatically available to you in your applications
 
-- `JsonProcessor` - Converts the return value into json, when the requested media type is `application/json` or any vendor specific json media type `application/vnd.foobar+json`
+- `JsonProcessor` - Converts the return value into json, when the requested media type is `application/json` or any json media subtype `application/foobar+json`
 - `ViewProcessor` - Renders a view, using the return value as the model, when the requested media type is `text/html`. It uses the normal [[View location conventions]], when choosing which view to render.
-- `XmlProcessor` - Converts the return value into xml, when the requested media type is `application/xml` or any vendor specific xml media type `application/vnd.foobar+xml`
+- `XmlProcessor` - Converts the return value into xml, when the requested media type is `application/xml` or any xml media subtype `application/foobar+xml`
 
 ## Controlling the negotiation
 
