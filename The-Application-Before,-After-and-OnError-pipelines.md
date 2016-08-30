@@ -81,7 +81,7 @@ The hooks are created by accessing the appropriate property on the `pipelines` p
 
 ### Implementing Interfaces
 
-By implementing the interfaces `IApplicationStartup` or `IRequestStartup` you can avoid having to create a bootstrapper.  Nancy will wire them in for you.  The `IApplicationStartup` interface has an abstract method `void Initialize(IPipelines pipelines)` that works the same as overriding `ApplicationStartup` in the bootstrapper. The `IRequestStartup` class has an `Initialize` method as well that takes a `NancyContext` as its second argument: `void Initialize(IPipelinese pipelines, NancyContext context)` and works the same as the `RequestStartup` bootstrapper override.
+By implementing the interfaces `IApplicationStartup` or `IRequestStartup` you can avoid having to create a bootstrapper.  Nancy will wire them in for you.  The `IApplicationStartup` interface has an abstract method `void Initialize(IPipelines pipelines)` that works the same as overriding `ApplicationStartup` in the bootstrapper. The `IRequestStartup` class has an `Initialize` method as well that takes a `NancyContext` as its second argument: `void Initialize(IPipelines pipelines, NancyContext context)` and works the same as the `RequestStartup` bootstrapper override.
 
 In both cases your implementing class can manage any dependencies it has the normal Nancy way: by including it in the constructor:
 
