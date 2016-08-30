@@ -52,7 +52,7 @@ public class HomeModule : NancyModule
 {
     public HomeModule()
     {
-        Get["/] = (parameters, token) =>
+        Get["/"] = (parameters, token) =>
         {
             var user = Context.CurrentUser.AsMyPrincipal();
             return Task.FromResult<dynamic>(user.FullName);
