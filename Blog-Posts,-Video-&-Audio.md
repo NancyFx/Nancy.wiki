@@ -26,7 +26,7 @@
 *  [[Enable CSRF Protection in Nancy |http://www.jhovgaard.com/nancy-csrf/]] 
 *  [[How to use PJAX with Nancy |http://www.jhovgaard.com/nancy-pjax/]] 
 *  [[Adding an Expires Header to Static Content in NancyFx |http://mike-ward.net/2014/01/13/adding-an-expires-header-to-static-content-in-nancyfx/]] 
-*  [[Nancy from an MVC Developer Point of View |http://endycahyono.com/article/nancy-from-mvc-dev/]] 
+*  [[Nancy from an MVC Developer Point of View |http://www.endycahyono.com/article/nancy-from-mvc-dev]] 
 *  [[Hosting NancyFx with OWIN on IIS With IIS Static Files Module |https://blog.tommyparnell.com/nancyfx-owin-iis/]] 
 *  [[NancyFX and Hypermedia |http://blog.jonathanchannon.com/2015/08/07/hypermedia-and-nancyfx/]]
 *  [[File Uploads with Nancy|http://bytefish.de/blog/file_upload_nancy/]] ([[github|https://github.com/bytefish/NancyFileUpload]])
