@@ -53,8 +53,10 @@ and with `RewriteLocalhost` setting set to `true` (see __Host Configuration__ se
 > Please either enable UrlReservations.CreateAutomatically on the HostConfiguration provided to 
 > the NancyHost, or create the reservations manually with the (elevated) command(s):
 >
-> netsh http add urlacl url=http://+:8799/nancy/ user=Everyone
+> netsh http add urlacl url=http://+:8799/nancy/ user=<domain\username>
 >
-> netsh http add urlacl url=http://+:9987/nancy/ user=Everyone
+> netsh http add urlacl url=http://+:9987/nancy/ user=<domain\username>
 
-Replace `DOMAIN\username` with your domain and username or your computer name and username if you are not joined to a domain. See <http://msdn.microsoft.com/en-us/library/ms733768.aspx> for more information.
+Replace `<domain\username>` with your domain and username or your computer name and username if you are not joined to a domain.
+
+See <http://msdn.microsoft.com/en-us/library/ms733768.aspx> for more information.
