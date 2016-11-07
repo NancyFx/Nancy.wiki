@@ -130,7 +130,7 @@ These methods can have primitive (string, int and so on) parameters and return a
 
 When you want to invoke one of these methods, from the diagnostics dashboard, Nancy presents you with a form that contains input fields that will be used to provide values to the methods parameter once it is invoked. The input fields contains information about the parameter name and type.
 
-The output of the method will then be rendered using the [JSON Report Format](http://www.servicestack.net/docs/framework/json-report-format) script, created by [ServiceStack](http://servicestack.net).
+The output of the method will then be rendered using the [JSON Report Format](http://docs.servicestack.net/html5reportformat) script, created by [ServiceStack](http://servicestack.net).
 
 #### Providing a description of your method
 
@@ -146,7 +146,7 @@ If your method has been decorated with the `DescriptionAttribute` and you also h
 
 #### Customizing the output with templates
 
-As previously mentioned, the output of your diagnostics method will be rendered using the [JSON Report Format](http://www.servicestack.net/docs/framework/json-report-format) and will use the formatting templates that it declares. However, Nancy provides you with the option to use custom output templates.
+As previously mentioned, the output of your diagnostics method will be rendered using the [JSON Report Format](http://docs.servicestack.net/html5reportformat) and will use the formatting templates that it declares. However, Nancy provides you with the option to use custom output templates.
 
 An output template is a `Mustache` template and you can specify a unique template for each of your diagnostics method. Just like with method descriptions, you have the possibility, to provide the template, using either an attribute or a property.
 
