@@ -71,7 +71,7 @@ When the user logs in or out, certain actions need to be taken, such as creating
 - `LoginWithoutRedirect` - Logs the user in and returns a response with status code 200 (OK)
 - `Login` will call the `IsAjaxRequest` extension method on the current request and perform a `LoginAndRedirect` if it was not an Ajax call, otherwise it will perform `LoginWithoutRedirect` 
 - `LogoutAndRedirect` - Logs the user out and redirects to the provided url
-- `LogoutWithoutRedirect` - Logs the user our and returns a response with status code 200 (OK)
+- `LogoutWithoutRedirect` - Logs the user out and returns a response with status code 200 (OK)
 - `Logout` will call the `IsAjaxRequest` extension method on the current request and perform a `LogoutAndRedirect` if it was not an Ajax call, otherwise it will perform `LogoutWithoutRedirect`
 
 Note1: The `IsAjaxRequest` extension method (found in Nancy.Extensions.RequestExtensions) will look for the `X-Requested-With` header and return true if it contains the value `XMLHttpRequest`
