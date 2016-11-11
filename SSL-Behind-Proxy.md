@@ -6,4 +6,4 @@ In your Bootstrapper simply call `SSLProxy.RewriteSchemeUsingForwardedHeaders(pi
 
 **NOTE** Your proxy must pass in either the `X-Forwarded-Proto` header or the newer `Forwarded` header with the value `proto=https` inside it
 
-[<< Part 22. Token](Token Authentication) - [Documentation overview](Documentation)
+[<< Part 22. Basic](Basic Authentication) - [Documentation overview](Documentation)
