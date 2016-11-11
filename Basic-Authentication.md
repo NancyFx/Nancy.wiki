@@ -73,3 +73,5 @@ To control when the user should be prompted for credentials. One of the followin
 ## Securing your routes / modules
 
 Once everything is wired up, it is time to secure your modules or individual routes. For a more indepth overview, please read [securing your resources](Authentication-overview#securing-your-resources)
+
+[<< Part 22. Forms](Forms Authentication) - [Documentation overview](Documentation) - [Part 23. SSL Behind Proxy >>](SSL Behind Proxy)
