@@ -69,7 +69,7 @@ The resulting convention provides the following features:
 
 ### Mapping individual files with AddFile
 
-The `AddFile` method enables you to map individual file names and locations. For example if you do not wish to store your _robots.txt_ file in the root of your application, but instead store it in your _/asserts_ folder, you could map the location of the file and Nancy would forward incoming requests, for that file, to the right location.
+The `AddFile` method enables you to map individual file names and locations. For example if you do not wish to store your _robots.txt_ file in the root of your application, but instead store it in your _/assets_ folder, you could map the location of the file and Nancy would forward incoming requests, for that file, to the right location.
 
 It is also possible to map extensionless files to physical files, for example _/style_ could be mapped to _/assets/style.css_. If a file request is then sent to _/style_, then the _/assets/style.css_ file will be returned in its place.
 
