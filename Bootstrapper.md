@@ -11,6 +11,10 @@ The default implementation that is shipped with Nancy sits on top of the [TinyIo
 When you want to change the runtime behavior of Nancy you are going to be doing this through a custom bootstrapper. Fortunately this doesn’t mean you have to implement a bootstrapper from scratch each time, but instead you derive from the “base” bootstrapper you are using and override one of the methods / properties. In this example the ApplicationStartup method is overridden:
 
 ```c#
+using Nancy;
+using Nancy.Bootstrapper;
+using Nancy.TinyIoc;
+
 public class CustomBootstrapper : DefaultNancyBootstrapper
 {
     protected override void ApplicationStartup(TinyIoCContainer container, IPipelines pipelines)
