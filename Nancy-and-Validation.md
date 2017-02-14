@@ -107,4 +107,17 @@ public class Bootstrap : DefaultNancyBootstrapper
     }
 }
 ```
+
+Unit testing validation 
+-----------------------
+
+Because NancyFX detects and instantiates validation classes automatically, there may be no explicit references in code to `Nancy.Validation.FluentValidation`, and so the build process used by some tools and test runners may 
+omit this assembly when building your unit test project. If this happens, your unit tests will fail with an exception
+
+> Nancy.Validation.ModelValidationException : No model validator factory could be located.
+> Please ensure that you have an appropriate validation package installed, such as 
+> one of the Nancy.Validation packages.
+ 
+You may need to explicitly copy all referenced assemblies to the output folder when building your test project. In NCrunch, this is the "Copy referenced assemblies to workspace" option in the project settings.
+
 [<< Part 23. SSL Behind Proxy](SSL Behind Proxy) - [Documentation overview](Documentation)
