@@ -22,6 +22,7 @@ Install-Package Nancy.Owin
 * **Create an OWIN startup file**
 ```c#
 using Owin;
+using Nancy.Owin;
 
 public class Startup
 {
