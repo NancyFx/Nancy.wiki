@@ -129,7 +129,7 @@ This means that the request needs to go through things such as route resolving w
 
 ## Letting IIS handle static content
 
-Sometimes you may want to allow IIS to handle static content for you rather than letting Nancy do it, maybe for performance reasons or possibly something gets miss-configured and it's not working. You can tell IIS to not use Nancy for static content by removing the handler for a specific path:
+Sometimes you may want to allow IIS to handle static content for you rather than letting Nancy do it, maybe for performance reasons or possibly something gets misconfigured and it's not working. You can tell IIS to not use Nancy for static content by removing the handler for a specific path:
 
 ```xml
 <location path="images">
