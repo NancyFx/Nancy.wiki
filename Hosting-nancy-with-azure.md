@@ -1,7 +1,7 @@
-#Hosting Nancy with Azure
-##Overview
+# Hosting Nancy with Azure
+## Overview
 This almost isn't worth writing, since there is little extra work to do in order to host Nancy on Azure.  Azure VMs now run full-trust IIS and so are capable of running just about anything IIS can locally.  However there are some Azure specific things you have to do to actually create an Azure project and deploy it to the cloud.  While these things are not Nancy specific, I will post the walkthrough here for the convenience of people who want to try it.
-##Quick Start
+## Quick Start
 First set up Nancy to run under ASP.NET as documented .  Again there is nothing special to deploying ASP.NET sites to Azure as it supports full IIS deployments.  I'll briefly describe the steps but anyone deploying to Azure for the first time should be sure to walk through the [[Windows Azure Training Kit|http://www.microsoft.com/downloads/en/details.aspx?FamilyID=413e88f8-5966-4a83-b309-53b7b77edf78&displaylang=en]] (I apologize if that link breaks, you know how reliable microsoft.com links are...) on how to setup an Azure project and deploy it.  
 
 These steps should help you set up your project to run locally on your DevFabric and once that's working you'll be ready to deploy Nancy to Azure.
