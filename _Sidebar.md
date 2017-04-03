@@ -30,7 +30,7 @@
   - [Stateless](/NancyFx/Nancy/wiki/Stateless-Authentication)
   - [Forms](/NancyFx/Nancy/wiki/Forms-Authentication)
   - [Basic](/NancyFx/Nancy/wiki/Basic-Authentication)
-2. [[SSL Behind Proxy]]
+1. [[SSL Behind Proxy]]
 1. [[Validation|Nancy-and-Validation]]
 1. More to come
 
