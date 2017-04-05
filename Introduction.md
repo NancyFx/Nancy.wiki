@@ -60,4 +60,6 @@ It is important that you declare your module public, otherwise NancyFx is not ab
 
 * [[Why use NancyFX?|http://blog.jonathanchannon.com/2012/12/19/why-use-nancyfx/]]
 
+***
+
 <p align="center">[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 2. Exploring the Nancy module »|Exploring the Nancy Module]]</p>
