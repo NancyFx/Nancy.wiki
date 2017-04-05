@@ -18,34 +18,31 @@ You can also follow the discussion on Twitter using the [#NancyFx](http://twitte
 [[Blog Posts, Video & Audio]]
 
 ### Extensions
-#####Logging 
+##### Logging 
 - [[Nancy and New Relic]]
 - [Nancy Elmah](https://github.com/creamdog/Nancy.Elmah) (Exception logging and viewing using [Elmah](https://code.google.com/p/elmah/))
 - [Nancy.Raygun](http://nuget.org/packages/Nancy.Raygun/) ([raygun.io](http://www.raygun.io) provider)
 
-#####Caching 
-
+##### Caching
 - [Nancy LightningCache](https://github.com/creamdog/Nancy.LightningCache) (Asynchronous route-specific caching)
 
-#####Front-end performance 
-
+##### Front-end performance 
 - [Nancy.AspNetSprites.Razor](https://github.com/JefClaes/Nancy.AspNetSprites.Razor) 
 - [Cassette.Nancy](https://github.com/ChrisMH/Cassette.Nancy)
 - [Squishit with Nancy](https://github.com/NancyFx/Nancy/wiki/SquishIt-with-Nancy)
 - [System.Web.Optimization with Nancy](https://github.com/NancyFx/Nancy/wiki/How-to-use-System.Web.Optimization-Bundling-with-Nancy)
 
-#####Authentication
+##### Authentication
 - [SimpleAuthentication (Manual Setup)](https://github.com/SimpleAuthentication/SimpleAuthentication/wiki/NancyFX-Manual-Setup)
 - [SimpleAuthentication (Automatic Setup)](https://github.com/SimpleAuthentication/SimpleAuthentication/wiki/NancyFX-Automatic-Setup)
 
-#####Serialization
+##### Serialization
 - [[Extending Serialization with Converters]]
 
-#####Enhancements
+##### Enhancements
 - [Nancy plugin for ReSharper](https://github.com/NancyFx/Nancy.ReSharper)
 
 ## Contributing
-
 * [[What can you help us out with]]
 * [[Getting the source code]]
 * [[Make sure line endings doesn't bite you]]
