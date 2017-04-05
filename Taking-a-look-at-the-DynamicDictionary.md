@@ -28,4 +28,4 @@ Get["/hello/{name}"] = parameters => {
 
 The stored values can explicitly or implicitly be cast to most of the primitive types and a special property, called `HasValue` can be checked to determine if a value has been assigned or not. The values also implement the `IEquatable<>` and `IConvertible` interfaces.
 
-[<< Part 4. Async](Async) - [Documentation overview](Documentation) - [Part 6. The before and after module hooks >>](The before and after module hooks)
+<p align="center">[[« Part 4. Async|Async]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 6. The before and after module hooks »|The before and after module hooks]]</p>
