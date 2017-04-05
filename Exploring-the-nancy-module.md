@@ -31,4 +31,6 @@ public class ResourceModule : NancyModule
 }
 ```
 
-[[<< Part 1. Introduction|Introduction]] - [[Documentation overview|Documentation]] - [[Part 3. Defining routes >>|Defining routes]]
+***
+
+<p align="center">[[« Part 1. Introduction|Introduction]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 3. Defining routes »|Defining routes]]</p>
