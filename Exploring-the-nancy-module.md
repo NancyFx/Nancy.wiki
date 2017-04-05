@@ -6,7 +6,7 @@ A module does more than allow you to define application behavior. A module also 
 
 You can have as many modules as you like in your application, just as long as there is at least one and that it has at least one route defined.
 
-##Modules are globally discovered
+## Modules are globally discovered
 
 Modules can be declared anywhere you like, just as long as they are available in the application domain at runtime. Nancy will scan and identify all types that are descendants of the NancyModule type. 
 
@@ -14,7 +14,7 @@ This means that you could, for example, define modules in external assemblies. A
 
 If you think that the scanning sounds expensive, don’t worry. This does not happen on each request to the application, it is part of the startup of any Nancy application and is only performed once and the information is then cached. 
 
-##Using modules to create a root for your routes
+## Using modules to create a root for your routes
 
 One of the small, yet neat, features of a module is the ability to define a module path. You can think of this as a root namespace for all the routes that are defined in the module. Each route will be subordinate to the path of the module. This saves you from having to repeat the common parts of the route patterns and also to nicely group your routes together based on their relationship
 
@@ -31,4 +31,4 @@ public class ResourceModule : NancyModule
 }
 ```
 
-[<< Part 1. Introduction](Introduction) - [Documentation overview](Documentation) - [Part 3. Defining routes >>](Defining routes)
+[[<< Part 1. Introduction|Introduction]] - [[Documentation overview|Documentation]] - [[Part 3. Defining routes >>|Defining routes]]
