@@ -2,8 +2,10 @@
 
 If you're getting the error:
 
-`Operator '+=' cannot be applied to operands of type 'Nancy.BeforePipeline' and 'lambda expression'
-Cannot convert lambda expression to type 'Nancy.BeforePipeline' because it is not a delegate type`
+```
+Operator '+=' cannot be applied to operands of type 'Nancy.BeforePipeline' and 'lambda expression'
+Cannot convert lambda expression to type 'Nancy.BeforePipeline' because it is not a delegate type
+```
 
 Confirm that your project is targeting .NET 4.5 before starting to use the async/await keywords. 
 
@@ -60,4 +62,4 @@ public MainModule()
 
 While there is nothing in the async support that *requires* 4.5 async/await (it's not used internally and still targets .net 4), we *do* expect that Tasks returned by routes to be "hot" (already started) If you choose to use this using only the TPL or using RX, please ensure every task that's returned from the delegates is hot, or the request will likely never return.
 
-[<< Part 3. Legacy Routing](Legacy Routing) - [Documentation overview](Documentation) - [Part 5. Taking a look at the DynamicDictionary >>](Taking a look at the DynamicDictionary)
+[[<< Part 3. Legacy Routing|Legacy Routing]] - [[Documentation overview|Documentation]] - [[Part 5. Taking a look at the DynamicDictionary >>|Taking a look at the DynamicDictionary]]
