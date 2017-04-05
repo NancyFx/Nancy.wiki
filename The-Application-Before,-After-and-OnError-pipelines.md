@@ -99,4 +99,6 @@ In both cases your implementing class can manage any dependencies it has the nor
         }
     }
 
-[<< Part 6. The before and after module hooks](The before and after module hooks) - [Documentation overview](Documentation) - [Part 8. Model binding >>](Model binding)
+***
+
+<p align="center">[[« Part 6. The before and after module hooks|The before and after module hooks]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 8. Model binding »|Model binding]]</p>
