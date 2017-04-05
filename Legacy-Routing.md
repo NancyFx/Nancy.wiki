@@ -141,4 +141,6 @@ public class Bootstrapper : DefaultNancyBootstrapper
 
 If you are replacing the route segment extractor, then you do the same thing except you provide a new value of the `RouteSegmentExtractor` property on the `NancyInternalConfiguration`.
 
-[[<< Part 3. Custom Routing|Custom Routing]] - [[Documentation overview|Documentation]] - [[Part 4. Async >>|Async]]
+***
+
+<p align="center">[[« Part 3. Custom Routing|Custom Routing]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 4. Async »|Async]]</p>
