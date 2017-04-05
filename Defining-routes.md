@@ -224,4 +224,6 @@ Post["/users/{id}/add/{category}"] = parameters => {
 };
 ```
 
-[[<< Part 2. Exploring the Nancy module|Exploring the Nancy module]] - [[Documentation overview|Documentation]] - [[Part 3. Custom routing >>|Custom Routing]]
+***
+
+<p align="center">[[« Part 2. Exploring the Nancy module|Exploring the Nancy module]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 3. Custom routing »|Custom Routing]]</p>
