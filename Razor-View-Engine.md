@@ -101,4 +101,6 @@ When you add a razor page using Visual Studio 2015's Add New Item (by right clic
 
 They are not actually needed because we already use Nancy.Viewengines.Razor. To prevent VS from automatically adding those references, don't use razor templates when adding the file. Instead add a plain HTML and rename the extension to `.cshtml`.
 
-[<< Part 10. Super Simple View Engine](The Super Simple View Engine) - [Documentation overview](Documentation) - [Part 10. Tips for Implementing your own View Engine >>](Implementing a View Engine)
+***
+
+<p align="center">[[« Part 10. Super Simple View Engine|The Super Simple View Engine]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 10. Tips for Implementing your own View Engine »|Implementing a View Engine]]</p>
