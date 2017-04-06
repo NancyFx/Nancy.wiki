@@ -162,4 +162,6 @@ The actual implementation of an authentication provider is going to vary dependi
 Your mileage may vary but that is the basic flow of an authentication provider.
 
 
-[<< Part 21. Extending Serialization with Converters](Extending Serialization with Converters) - [Documentation overview](Documentation) - [Part 22. Stateless >>](Stateless authentication)
+***
+
+<p align="center">[[« Part 21. Extending Serialization with Converters|Extending Serialization with Converters]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 22. Stateless »|Stateless authentication]]</p>
