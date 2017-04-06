@@ -8,4 +8,6 @@ _This page will contain implementation advice for view engines_
 * The initialize method is called when the view engine is created and all views that the engine can render will be passed in, along with the view cache
 * If possible, integrate support for csrf (cross-site request forgery). Nancy comes with built in support but the engine needs to make use of it
 
-[<< Part 10. Razor](Razor View Engine) - [Documentation overview](Documentation) - [Part 11. View location conventions >>](View location conventions)
+***
+
+<p align="center">[[« Part 10. Razor|Razor View Engine]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 11. View location conventions »|View location conventions]]</p>
