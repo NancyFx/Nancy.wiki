@@ -110,4 +110,6 @@ protected virtual CryptographyConfiguration CryptographyConfiguration
 }
 ```
 
-[<< Part 18. Generating a custom error page](Generating a custom error page) - [Documentation overview](Documentation) - [Part 20. Content negotiation >>](Content negotiation)
+***
+
+<p align="center">[[« Part 18. Generating a custom error page|Generating a custom error page]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 20. Content negotiation »|Content negotiation]]</p>
