@@ -309,4 +309,6 @@ public class AuthModule : NancyModule
 }
 ```
 
-[<< Part 7. The Application Before, After and OnError pipelines](The Application Before, After and OnError pipelines) - [Documentation overview](Documentation) - [Part 9. Bootstrapper >>](Bootstrapper)
+***
+
+<p align="center">[[« Part 7. The Application Before, After and OnError pipelines|The Application Before, After and OnError pipelines]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 9. Bootstrapper »|Bootstrapper]]</p>
