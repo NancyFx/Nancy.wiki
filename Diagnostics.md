@@ -189,5 +189,6 @@ Instead of using the default output format, the method also provides a custom `M
 
 A proper diagnostics provider would probably take a couple of constructor dependencies in order to be able to access the various pieces of the application.
 
+***
 
-[<< Part 15. Managing static content](Managing static content) - [Documentation overview](Documentation) - [Part 17. Adding a custom favicon >>](Adding a custom favicon)
+<p align="center">[[« Part 15. Managing static content|Managing static content]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 17. Adding a custom favicon »|Adding a custom favicon]]</p>
