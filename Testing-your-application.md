@@ -183,4 +183,6 @@ These methods could be helpful while testing the inner workings of your applicat
 * [[Hat and shoeless testing with Simple.Data|http://www.marcusoft.net/2013/02/NancyTesting4.html]]
 * [[Executable Specifications Through The Full Stack, In Memory|http://www.marcusoft.net/2013/02/NancyTesting5.html]]
 
-[<< Part 12. Localization](Localization) - [Documentation overview](Documentation) - [Part 14. The root path >>](The root path)
+***
+
+<p align="center">[[« Part 12. Localization|Localization]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 14. The root path »|The root path]]</p>
