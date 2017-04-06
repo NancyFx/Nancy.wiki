@@ -97,8 +97,6 @@ public class JwtToken
 }
 ```
 
+***
 
-
-
-
-[<< Part 22. Authentication](Authentication overview) - [Documentation overview](Documentation) - [Part 22. Forms >>](Forms Authentication)
+<p align="center">[[« Part 22. Authentication|Authentication overview]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 22. Forms »|Forms Authentication]]</p>
