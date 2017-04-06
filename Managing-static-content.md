@@ -173,4 +173,6 @@ You will also have to add the following to your `Web.config`:
 
 Without this additional configuration, the `StaticFileModule` from OWIN would intercept the request and return a 404.
 
-[<< Part 14. The root path](The root path) - [Documentation overview](Documentation) - [Part 16. Diagnostics >>](Diagnostics)
+***
+
+<p align="center">[[« Part 14. The root path|The root path]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 16. Diagnostics »|Diagnostics]]</p>
