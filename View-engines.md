@@ -56,7 +56,7 @@ Get["/products"] = parameters => {
 };
 ```
 
-As part of the new [Content Negotiation](Content Negotiation) features in 0.12, if Nancy could not find your view, the server will return 406 Not Acceptable instead.
+As part of the new [[Content Negotiation]] features in 0.12, if Nancy could not find your view, the server will return 406 Not Acceptable instead.
 
 ***
 
