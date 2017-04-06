@@ -99,4 +99,4 @@ public class JwtToken
 
 ***
 
-<p align="center">[[« Part 22. Authentication|Authentication overview]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 22. Forms »|Forms Authentication]]</p>
+<p align="center">[[« Part 22. Authentication|Authentication overview]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 22. Forms Authentication »|Forms Authentication]]</p>
