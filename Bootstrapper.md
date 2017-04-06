@@ -51,4 +51,6 @@ public class Home : NancyModule
 }
 ```
 
-[<< Part 8. Model binding](Model binding) - [Documentation overview](Documentation) - [Part 10. View Engines >>](View Engines)
+***
+
+<p align="center">[[« Part 8. Model binding|Model binding]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 10. View Engines »|View Engines]]</p>
