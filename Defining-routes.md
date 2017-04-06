@@ -224,7 +224,7 @@ Post["/users/{id}/add/{category}"] = parameters => {
 };
 ```
 
-## Interface and Implementation
+## Separating interface from implementation
 
 In practice it is often good design to separate a service interface from the implementation.
 
