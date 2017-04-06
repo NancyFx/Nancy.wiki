@@ -28,7 +28,7 @@ To indicate which data types your converter supports, you need to supply an impl
   }
 ```
 
-A more complicated converter supporting multiple types could store the list in a static array and return that array, since arrays implement `IEnumerable`1` as well.
+A more complicated converter supporting multiple types could store the list in a static array and return that array, since arrays implement ``IEnumerable`1`` as well.
 
 To perform the actual conversion, supply implementations of `Serialize` and `Deserialize`:
 
@@ -151,4 +151,6 @@ It is beyond the scope of this documentation to fully explain how to take contro
 
 More information can be found at MSDN ([here](http://msdn.microsoft.com/en-us/library/2baksw0z(v=vs.110).aspx) and [here](http://msdn.microsoft.com/en-us/library/system.xml.serialization.ixmlserializable(v=vs.110).aspx)), as well as in many tutorials available on the web ([here's one](http://www.codeproject.com/Articles/43237/How-to-Implement-IXmlSerializable-Correctly)).
 
-[<< Part 20. Content negotiation](Content negotiation) - [Documentation overview](Documentation) - [Part 22. Authentication >>](Authentication overview)
+***
+
+<p align="center">[[« Part 20. Content negotiation|Content negotiation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 22. Authentication »|Authentication overview]]</p>
