@@ -229,7 +229,7 @@ Post["/users/{id}/add/{category}"] = parameters => {
 In practice it is often good design to separate a service interface from the implementation.
 
 ```c#
-Get[/favoriteNumber/{value:int}"] = FavoriteNumber;
+Get["/favoriteNumber/{value:int}"] = FavoriteNumber;
 ```
 
 We can separate the implementation by writing a method `FavoriteNumber`:
