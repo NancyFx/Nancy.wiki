@@ -176,4 +176,6 @@ Starting from v1.2, SSVE performs automatic path expansion in all HTML attribute
 
 It is possible to extend the SSVE to support additional 'matchers' to meet your needs.  [This stackoverflow post](http://stackoverflow.com/a/23614404/350933) gives an example of how to do this by describing how you could extend the SSVE to support text translation substitutions similar to the "@Text.TranslationKey" token support of the Razor View Engine.
 
-[<< Part 10. View Engines](View Engines) - [Documentation overview](Documentation) - [Part 10. Razor >>](Razor View Engine)
+***
+
+<p align="center">[[« Part 10. View Engines|View Engines]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 10. Razor »|Razor View Engine]]</p>
