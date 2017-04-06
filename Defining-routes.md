@@ -224,6 +224,22 @@ Post["/users/{id}/add/{category}"] = parameters => {
 };
 ```
 
+## Interface and Implementation
+
+In practice it is often good design to separate a service interface from the implementation.
+
+```c#
+Get[/favoriteNumber/{value:int}"] = FavoriteNumber;
+```
+
+We can separate the implementation by writing a method `FavoriteNumber`:
+
+```c#
+private dynamic FavoriteNumber (dynamic parameters) {
+    return "So your favorite number is " + parameters.value + "?";
+}
+```
+
 ***
 
 <p align="center">[[« Part 2. Exploring the Nancy module|Exploring the Nancy module]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 3. Custom routing »|Custom Routing]]</p>
