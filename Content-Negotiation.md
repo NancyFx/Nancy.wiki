@@ -180,10 +180,10 @@ Func<
 
 Essentially this is a function that takes the `NancyContext` and the current accept headers (name and quality pairs) and expects you to return the modified list of accept headers.
 
-By default Nancy ships with the following conventions, in the  `Nancy.Conventions.BuiltInAcceptHeaderCoercions class`,  with those marked with (*) switched on by default:
+By default Nancy ships with the following conventions, in the  `Nancy.Conventions.BuiltInAcceptHeaderCoercions class`,  with those marked with (\*) switched on by default:
 
-- `BoostHtml` (*) - boosts the priority of text/html if it’s specified by has a lower priority than other content types.
-- `CoerceBlankAcceptHeader` (*) - proves a default accept header if a blank one is specified.
+- `BoostHtml` (\*) - boosts the priority of text/html if it’s specified by has a lower priority than other content types.
+- `CoerceBlankAcceptHeader` (\*) - proves a default accept header if a blank one is specified.
 - `CoerceStupidBrowsers` - replaces the accept header for older browsers that say they want xml rather than html.
 
 Altering which (if any) coercions are enabled is done via the `ConfigureConventions` method in the bootstrapper:
@@ -224,4 +224,6 @@ Nancy will automatically add link and vary headers to negotiated responses. The 
 * [[Revisting Content Negotiation and APIs part 2|http://www.philliphaydon.com/2013/05/09/nancyfx-revisiting-content-negotiation-and-apis-part-2/]]
 * [[Revisting Content Negotiation and APIs part 3|http://www.philliphaydon.com/2013/05/20/nancyfx-revisiting-content-negotiation-and-apis-part-3/]]
 
-[<< Part 19. The cryptography helpers](The cryptography helpers) - [Documentation overview](Documentation) - [Part 21. Authentication >>](Authentication overview)
+***
+
+<p align="center">[[« Part 19. The cryptography helpers|The cryptography helpers]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 21. Authentication »|Authentication overview]]</p>
