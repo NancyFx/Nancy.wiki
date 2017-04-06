@@ -226,4 +226,4 @@ Nancy will automatically add link and vary headers to negotiated responses. The 
 
 ***
 
-<p align="center">[[« Part 19. The cryptography helpers|The cryptography helpers]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 21. Authentication »|Authentication overview]]</p>
+<p align="center">[[« Part 19. The cryptography helpers|The cryptography helpers]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Part 21. Extending Serialization with Converters »|Extending Serialization with Converters]]</p>
