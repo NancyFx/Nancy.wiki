@@ -120,4 +120,6 @@ omit this assembly when building your unit test project. If this happens, your u
  
 You may need to explicitly copy all referenced assemblies to the output folder when building your test project. In NCrunch, this is the "Copy referenced assemblies to workspace" option in the project settings.
 
-[<< Part 23. SSL Behind Proxy](SSL Behind Proxy) - [Documentation overview](Documentation)
+***
+
+<p align="center">[[« Part 23. SSL Behind Proxy|SSL Behind Proxy]]&nbsp;&nbsp;—&nbsp;&nbsp;[[Documentation overview|Documentation]]</p>
