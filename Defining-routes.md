@@ -36,7 +36,7 @@ public class ProductsModule : NancyModule
 
 The Method is the [HTTP method](http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html) that is used to access the resource. Nancy supports the following methods `DELETE`, `GET`, `HEAD`, `OPTIONS`, `POST`, `PUT` and `PATCH`.
 
-By default, `HEAD` requests are automatically handled for all routes that are declared for `GET` requests. If you want to manually handle `HEAD` requests, you can set `StaticConfiguration.EnableHeadRouting` to `true` and define the routes in your modules.
+By default, `HEAD` requests are automatically handled for all routes that are declared for `GET` requests. If you want to manually handle `HEAD` requests, you can set `StaticConfiguration.EnableHeadRouting` to `true` and define the routes in your modules. You can also check to see if `Request.Method` is `"HEAD"` (within your `GET`-routed request) if you need to handle that verb differently, but still want to take advantage of Nancy's automatic `HEAD` routes.
 
 ## Pattern
 
