@@ -23,6 +23,7 @@ AllowChunkedEncoding|Determines if `Transfer-Encoding: Chunked` is allowed for t
 EnableClientCertificates|Determines whether client certificates are enabled or not. When set to true the host will request a client certificate if the request is running over SSL|false
 RewriteLocalhost|Determines if localhost uris are  rewritten to `http://+:port/` style uris to allow for listening on all ports, but requiring either a namespace reservation, or admin access|true
 UnhandledExceptionCallback|Provides a callback to be called if there's an unhandled exception in the host. __Note:__ this will __not__ be called for normal Nancy exceptions that are handled by the Nancy handlers. The callback is of the type `Action<Exception>`|Write to debug window
+MaximumConnectionCount|The total number of available request connections Nancy can maintain simultaneously. (Nancy 2.0)| One half of available processor thread count.
 UrlReservations|Configuration around automatically creating namespace reservations|See below
 
 The `UrlReservations` property provides several options that can be used to determine the behavior
@@ -60,3 +61,6 @@ and with `RewriteLocalhost` setting set to `true` (see __Host Configuration__ se
 Replace `<domain\username>` with your domain and username or your computer name and username if you are not joined to a domain.
 
 See <http://msdn.microsoft.com/en-us/library/ms733768.aspx> for more information.
+
+## Connection Management
+Self host provides connection management via the HostConfiguration.MaximumConnectionCount property. By default this is set to one half of the logical core count (to maintain connections only on actual core threads and not the hyperthreaded count.) You may change this value and experiment with it to your needs. A general rule of thumb for this is that a higher value will mean more connections can be maintained at a slower average response time; while fewer connections will be rejected. Alternatively, lower values will result in fewer connections, yet will be maintained at a faster average response time.
