@@ -30,6 +30,7 @@
     - [[Stateless|Stateless Authentication]]
     - [[Forms|Forms Authentication]]
     - [[Basic|Basic Authentication]]
+    - [[Token|Token-Authentication]]
 23. [[SSL Behind Proxy]]
 24. [[Validation|Nancy-and-Validation]]
 25. More to come
