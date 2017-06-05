@@ -83,7 +83,7 @@ var configuration =
         }
     });
 
-StatelessAuthentication.Enable(this,configuration);
+StatelessAuthentication.Enable(pipelines, configuration);
 
 ```
 
