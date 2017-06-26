@@ -56,7 +56,7 @@ var configuration =
 
 Sample for securing a single module with JWT using [jose-jwt](https://github.com/dvsekhvalnov/jose-jwt) library :
 
-```
+```c#
 var configuration =
     new StatelessAuthenticationConfiguration(ctx =>
     {
