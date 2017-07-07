@@ -10,11 +10,15 @@ The dashboard is automatically available to you, in your application. However in
 
 To configure a password for your diagnostics dashboard, you need to override the `DiagnosticsConfiguration` property of your [[Bootstrapper]]. Once overridden, you should return an instance of the `DiagnosticsConfiguration` that has had a password assigned to the `Password` property.
 ```c#
+using Nancy.Diagnostics;
+using Nancy.Configuration;
+...
 public class CustomBootstrapper : DefaultNancyBootstrapper
 {
-    protected override DiagnosticsConfiguration DiagnosticsConfiguration
+    public override void Configure(INancyEnvironment environment)
     {
-        get { return new DiagnosticsConfiguration { Password = @"A2\6mVtH/XRT\p,B"}; }
+        environment.Diagnostics(true, "password");
+        base.Configure(environment);
     }
 }
 ```
