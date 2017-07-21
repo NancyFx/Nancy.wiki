@@ -32,7 +32,7 @@ Now that transactions get more usable, it's also interesting to add Nancy's inte
 <?xml version="1.0" encoding="utf-8"?>
 <extension xmlns="urn:newrelic-extension">
     <instrumentation>
-        <tracerFactory name="NewRelic.Agent.Core.Tracer.Factories.BackgroundThreadTracerFactory" metricName="Custom/Endpoint>
+        <tracerFactory name="NewRelic.Agent.Core.Tracer.Factories.BackgroundThreadTracerFactory" metricName="Custom/Endpoint">
             <match assemblyName="Nancy" className="Nancy.NancyEngine">
                 <exactMethodMatcher methodName="HandleRequest" />
             </match>
