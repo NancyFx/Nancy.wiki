@@ -14,13 +14,16 @@ public abstract class BaseModule : NancyModule
         Before += ctx =>
         {
             var routeDescription = ctx.ResolvedRoute.Description;
-            NewRelicAgent.SetTransactionName("Custom", string.Format("{0} {1}", routeDescription.Method, routeDescription.Path));
+            NewRelicAgent.SetTransactionName("Custom/Endpoint", string.Format("{0} {1}", routeDescription.Method, routeDescription.Path));
 
             return null;
         };
     }
 }
 ```
+
+Then you need to install New Relic's .Net agent on your system.  Make sure that the architecture (32-bit or 64-bit) matches your system. Also, if you're running a non-IIS app, make sure you check the `Instrument All .NET Applications` box.
+
 **Note:** I added the request method because it doesn't seem to be traced by NewRelic...
 
 Now that transactions get more usable, it's also interesting to add Nancy's internals to NewRelic's transaction timings. To achieve that, create and deploy a [custom instrumentation file](https://docs.newrelic.com/docs/agents/net-agent/instrumentation/net-custom-instrumentation) with the following content:
@@ -29,7 +32,7 @@ Now that transactions get more usable, it's also interesting to add Nancy's inte
 <?xml version="1.0" encoding="utf-8"?>
 <extension xmlns="urn:newrelic-extension">
     <instrumentation>
-        <tracerFactory>
+        <tracerFactory name="NewRelic.Agent.Core.Tracer.Factories.BackgroundThreadTracerFactory" metricName="Custom/Endpoint>
             <match assemblyName="Nancy" className="Nancy.NancyEngine">
                 <exactMethodMatcher methodName="HandleRequest" />
             </match>
@@ -37,6 +40,8 @@ Now that transactions get more usable, it's also interesting to add Nancy's inte
     </instrumentation>
 </extension>
 ```
+This file should be place in `C:\ProgramData\New Relic\.NET Agent\Extensions`.  
+
 You will now see the time spent by Nancy (and your application code) to handle the request.
 
 # Alternative Approach
