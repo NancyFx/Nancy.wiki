@@ -40,7 +40,7 @@ Now that transactions get more usable, it's also interesting to add Nancy's inte
     </instrumentation>
 </extension>
 ```
-This file should be place in `C:\ProgramData\New Relic\.NET Agent\Extensions`.  
+This file should be placed in `C:\ProgramData\New Relic\.NET Agent\Extensions`.  
 
 You will now see the time spent by Nancy (and your application code) to handle the request.
 
