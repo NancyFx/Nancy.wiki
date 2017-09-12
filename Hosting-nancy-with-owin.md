@@ -78,6 +78,7 @@ public class Startup
 ```
 * **Main Entry Point**
 ```c#
+using System;
 using Microsoft.Owin.Hosting;
 
 class Program
