@@ -238,6 +238,3 @@ You will also have to add the following to your Web.config:
 ```
 
 Without this additional configuration, the `StaticFileModule` from OWIN would intercept the request and return a 404.
-
-##  If you are Using a WebForm WebSite Project with Owin and Nancy
-You also use the Nancy.ddl from [BaiShouDan](https://github.com/BaiShouDan/Nancy/tree/Owin_With_Webform) that exclude Filetype .aspx, .asmx and others from the Nancy pipeline and permit a correct post-back response. It's based on the stable version 1.4.4 of nancy.
