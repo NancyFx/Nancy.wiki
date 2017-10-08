@@ -62,5 +62,13 @@ Replace `<domain\username>` with your domain and username or your computer name 
 
 See <http://msdn.microsoft.com/en-us/library/ms733768.aspx> for more information.
 
+Another way to resolve **Namespace Reservation** is to use a `HostConfiguration `
+
+      HostConfiguration hostConfigs = new HostConfiguration();
+            hostConfigs.UrlReservations.CreateAutomatically = true;
+
+      var host = new NancyHost(new Uri("http://localhost:1234"), new Bootstrapper() ,hostConfigs);
+            host.Start();
+
 ## Connection Management
 Self host provides connection management via the HostConfiguration.MaximumConnectionCount property. By default this is set to one half of the logical core count (to maintain connections only on actual core threads and not the hyperthreaded count.) You may change this value and experiment with it to your needs. A general rule of thumb for this is that a higher value will mean more connections can be maintained at a slower average response time; while fewer connections will be rejected. Alternatively, lower values will result in fewer connections, yet will be maintained at a faster average response time.
