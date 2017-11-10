@@ -67,7 +67,8 @@ Another way to resolve **Namespace Reservation** is to use a `HostConfiguration 
       HostConfiguration hostConfigs = new HostConfiguration();
             hostConfigs.UrlReservations.CreateAutomatically = true;
 
-      var host = new NancyHost(new Uri("http://localhost:1234"), new Bootstrapper() ,hostConfigs);
+      Uri uri = new Uri("http://localhost:1234")
+      var host = new NancyHost(hostConfigs, uri);
             host.Start();
 
 ## Connection Management
