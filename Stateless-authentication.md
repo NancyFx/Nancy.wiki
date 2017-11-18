@@ -23,6 +23,8 @@ Stateless Authentication can be enabled for:
 StatelessAuthentication.Enable(pipelines, statelessAuthConfiguration);
 ```
 
+This should be called from either `ApplicationStartup` or `RequestStartup` methods of your bootstrapper.
+
 ### Per module
 ```c#
 StatelessAuthentication.Enable(this, statelessAuthConfiguration);
