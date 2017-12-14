@@ -22,6 +22,7 @@ You can also follow the discussion on Twitter using the [#NancyFx](http://twitte
 - [[Nancy and New Relic]]
 - [Nancy Elmah](https://github.com/creamdog/Nancy.Elmah) (Exception logging and viewing using [Elmah](https://code.google.com/p/elmah/))
 - [Nancy.Raygun](http://nuget.org/packages/Nancy.Raygun/) ([raygun.io](http://www.raygun.io) provider)
+- [Nancy.Serilog](https://github.com/Zaid-Ajaj/Nancy.Serilog) Serilog provider for application-wide logging
 
 ##### Caching
 - [Nancy LightningCache](https://github.com/creamdog/Nancy.LightningCache) (Asynchronous route-specific caching)
