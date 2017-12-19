@@ -6,7 +6,7 @@ _If you find any breaking changes that are not documented here, please let us kn
 - None
 
 ## 2.0.0-alpha
-- Not tracked
+- `JsonResponse` now requires a `INancyEnvironment` - https://github.com/NancyFx/Nancy/commit/793104fcc7468cacd90c5bdd4077789fd1f04cd0
 
 ## 2.0.0-barneyrubble
 - Not tracked
