@@ -35,7 +35,7 @@ public class CustomBootstrapper : DefaultNancyBootstrapper
 ```
 When your application runs, the bootstrapper will register this implementation in the current container and will be used when dependencies on the `IRootPathProvider` are resolved.
 
-##Uploading Files
+## Uploading Files
 
 To upload a file in Nancy you need to take the content stream of the uploaded file, create a file on disk and write that stream to disk.
 
