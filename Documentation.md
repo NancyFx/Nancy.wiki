@@ -37,7 +37,7 @@
   - [[SSL Behind Proxy]]
   - [[Testing your application]]
   - [[The cryptography helpers]]
-  - [[Validation]]
+  - [[Validation|Nancy-and-Validation]]
 
 ## Hosting
 * [[Hosting Nancy with ASP.NET]]
