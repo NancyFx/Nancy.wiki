@@ -2,7 +2,7 @@
 OWIN defines a standard interface between .NET web servers and web applications. The goal of the OWIN interface is to decouple server and application, encourage the development of simple modules for .NET web development, and, by being an open standard, stimulate the open source ecosystem of .NET web development tools. For more information please visit the official website at http://owin.org/
 
 # Katana
-[Katana](http://katanaproject.codeplex.com/documentation) is OWIN implementations for Microsoft servers and frameworks.
+[Katana](https://github.com/aspnet/AspNetKatana/) is OWIN implementations for Microsoft servers and frameworks.
 
 ## Katana - ASP.NET Host
 *Note: Assumes your project is an ASP.NET project with Nancy.dll referenced and without any Nancy.Hosting.xxxxx.dll referenced.*
