@@ -52,4 +52,4 @@ You can also follow the discussion on Twitter using the [#NancyFx](http://twitte
 * [[Git Workflow]]
 * [[Having trouble with rake?]]
 * Coding styles (+ ReSharper file and test naming)
-* SharedAssemblyInfo.cs / Breaking all your projects on commit ;-)
+* SharedAssemblyInfo.cs / Breaking all your projects on commit ;
