@@ -64,7 +64,7 @@ See <http://msdn.microsoft.com/en-us/library/ms733768.aspx> for more information
 
 Another way to resolve **Namespace Reservation** is to use a `HostConfiguration `
 
-      new HostConfiguration
+      var hostConfigs = new HostConfiguration
             {
                 UrlReservations = new UrlReservations() { CreateAutomatically = true }
             };
