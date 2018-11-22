@@ -2,7 +2,7 @@ To authenticate the client the client can send a certificate. To do this in Nanc
 
 ## Configuration of `Aspnet`.
 
-If the `web.config` file within the `system.webServer` tag we need to specify we want to be able to receive a ClientCertificate. Like this:
+In the `web.config` file within the `system.webServer` tag we need to specify that we want to be able to receive a ClientCertificate. Like this:
 
 ```xml
 <security>
@@ -95,7 +95,7 @@ netsh http add sslcert ipport=0.0.0.0:1234 certhash=303b4adb5aeb17eeac00d8576693
 ```
 
 ## Configuration of `OWIN`
-It'll just be there if the host sends it on.
+It'll just be there if the host turns it on.
 
 If you use IIS as a host. You'll need to do the same config as with Aspnet. And you'll need an OWIN Aspnet host that supports the ClientCertificate. The [one](https://github.com/NancyFx/Nancy/blob/master/src/Nancy.Demo.Hosting.Owin/SimpleOwinAspNetHost.cs) in the OWIN demo in Nancy does. The [one](https://github.com/prabirshrestha/simple-owin) by @prabirshrestha also does.
 
