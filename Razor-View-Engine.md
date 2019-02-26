@@ -4,6 +4,8 @@ Remember that Nancy still binds your model to `@Model` not `@model` like in ASP.
 
 ## Installing Razor
 
++ Please note that Nancy does not yet support the Razor View Engine on .NET Core
+
 Simply reference `Nancy.ViewEngines.Razor.dll` (preferably by installing the `Nancy.ViewEngines.Razor` nuget) and return views ending in `cshtml` or `vbhtml` it's that simple.
 
 ## Configuring Razor ##
