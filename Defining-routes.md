@@ -1,4 +1,4 @@
-*Note: This applies to Nancy 0.17.0 onwards, if you're still using a previous version of Nancy please refer to [[Legacy Routing]]*
+*Note: This applies to Nancy 0.17.0 to 1.4.3, if you're still using a previous version of Nancy please refer to [[Legacy Routing]]. If you are using version 2 or later, note that [the syntax has changed](https://github.com/NancyFx/Nancy/wiki/Nancy-v2-Upgrade-Notes#user-content-routing).*
 
 Routes are defined in the constructor of a module. In order to define a route in Nancy, you need to specify a `Method` + `Pattern` + `Action` + (optional) `Condition`.
 
