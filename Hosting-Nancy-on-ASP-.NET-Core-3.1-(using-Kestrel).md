@@ -23,17 +23,18 @@ We'll need to modify both the provided Program.cs and Startup.cs before we can a
 ```
         public static void Main(string[] args)
         {
-            var host = new WebHostBuilder()
-                .UseContentRoot(Directory.GetCurrentDirectory())
-                .UseKestrel(o => {
-                    // required in .NET Core 3.0+
-                    o.AllowSynchronousIO = true;
-                })
-                .UseStartup<Startup>()
-                .Build();
-
-            host.Run();
+            CreateHostBuilder(args).Build().Run();
         }
+
+        public static IHostBuilder CreateHostBuilder(string[] args) =>
+            Host.CreateDefaultBuilder(args)
+                .ConfigureWebHostDefaults(webBuilder =>
+                {
+                    webBuilder.UseContentRoot(Directory.GetCurrentDirectory())
+                        .UseKestrel(o => o.AllowSynchronousIO = true)
+                        .UseStartup<Startup>();
+                });
+    }
 ```
 
 Finally, adjust your Startup.cs to use OWIN, and to connect OWIN to Nancy:
@@ -55,6 +56,25 @@ Finally, adjust your Startup.cs to use OWIN, and to connect OWIN to Nancy:
         }
     }
 ```
-At this point, you should be able to add Nancy module classes and they will be picked up automatically. You can start the application by calling `dotnet run` in your project directory, or using [IIS' ASP Core hosting](https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/iis/?view=aspnetcore-3.1). 
+At this point, you should be able to add Nancy module classes and they will be picked up automatically. You can start the application by calling `dotnet run` in your project directory.
+
+# Hosting on IIS
+
+ASP.NET Core applications can be hosted by IIS. Do do this, first follow the instructions in [IIS' ASP Core hosting](https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/iis/?view=aspnetcore-3.1) to prepare your IIS instance to host your applications. 
+
+## Special Notes for IIS and .NET Core 3.0+
+
+IIS offers two hosting models: in-process and out-of-process. As of .NET Core 3.0, in-process is the default. However, you [cannot use Kestrel for in-process IIS deployments in .NET Core 3.0+](https://stackoverflow.com/questions/58080353/application-is-running-inside-iis-process-but-is-not-configured-to-use-iis-serve). You can either modify your Program.cs as described in the link to run on IIS only (replace `UseKestrel()` with `UseIISIntegration()`), or switch to the out-of-process hosting model.
+
+To adjust the hosting model, add the following to the main PropertyGroup in your csproj file:
+```
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <AspNetCoreHostingModel>OutOfProcess</AspNetCoreHostingModel>
+    ...
+  </PropertyGroup>
+```
+
+
 
 
