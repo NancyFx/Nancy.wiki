@@ -55,6 +55,7 @@
 * [[Implementing a Host]]
 * [[Accessing the client certificate when using SSL]]
 * [[Running Nancy on your Raspberry Pi]]
+* [Running Nancy with ASP.NET Core 3.1](/NancyFx/Nancy/wiki/Hosting-Nancy-on-ASP-.NET-Core-3.1-(using-Kestrel))
 
 ## Bootstrappers / Container Support
 * [[Bootstrapping Nancy]]
